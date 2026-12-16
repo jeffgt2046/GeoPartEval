@@ -1,0 +1,5 @@
+- ou_benchmark produces figures for the analytical benchmark section
+- sampling_kmeans produces figures for the sampling bias Section 5.3.1
+- steady_state_convergence produces figures for Section 5.3.3
+- trunction produces figures for "Saturation and data length" under Section 5.3.2
+- fullfield_reconstruction produces figures for Section 5.3.2
